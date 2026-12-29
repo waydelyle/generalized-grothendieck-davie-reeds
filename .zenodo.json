@@ -1,0 +1,19 @@
+{
+  "title": "Closed-Form Davie-Reeds Lower Bounds for Generalized Grothendieck Constants K_G(d -> n) and Quaternionic Grothendieck Constant K_G^H >= 1.17839",
+  "upload_type": "dataset",
+  "description": "Closed-form Davie-Reeds lower bounds for generalized Grothendieck constants K_G(d -> n) resolving Jop Briet's 2011 open problem, beating 135/137 prior rigorous records and establishing K_G^H >= 1.17839 (closing 54.9% of the remaining Friedland-Lai-Lim gap), with exact zero-float rational and 65-digit interval-arithmetic verifiers.",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Grothendieck constant",
+    "quaternionic Grothendieck constant",
+    "Davie-Reeds bound",
+    "Bell inequalities",
+    "quantum nonlocality"
+  ]
+}
